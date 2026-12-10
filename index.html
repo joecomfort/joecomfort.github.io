@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joe Comfort Ime · AI Automation Specialist</title>
+<meta name="description" content="I build AI automations that answer your customers on WhatsApp, book appointments, chase payments, follow up leads and report to you every morning. 100+ systems built on Make, n8n and Zapier.">
+<meta property="og:title" content="Joe Comfort Ime · AI Automation Specialist">
+<meta property="og:description" content="Your business, running on autopilot. WhatsApp receptionists, booking engines, payment chasers, lead engines and owner reports, built and maintained for you.">
+<meta property="og:image" content="https://joeey00001.github.io/img/joe-og.jpg">
+<meta property="og:url" content="https://joeey00001.github.io/">
+<link rel="canonical" href="https://joeey00001.github.io/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0d16">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0d16'/%3E%3Ccircle cx='20' cy='32' r='7' fill='%2377f2c8'/%3E%3Ccircle cx='44' cy='32' r='7' fill='%23927dff'/%3E%3Cpath d='M27 32h10' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0d16; --bg2:#0f1422; --card:#121829; --card2:#161d31;
+  --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.14);
+  --text:#eef1f8; --soft:#a9b2c7; --mute:#6f7a93;
+  --mint:#77f2c8; --violet:#927dff; --amber:#ffb85c;
+  --grad:linear-gradient(100deg,#77f2c8,#7fc8ff 45%,#927dff);
+  --r:18px;
+  --serif:'Instrument Serif',Georgia,serif;
+  --mono:'JetBrains Mono',Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.6vw,54px);font-weight:700;margin-top:14px}
+h2 em,h1 em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
+.lead{color:var(--soft);font-size:clamp(16px,1.6vw,19px);max-width:640px;margin-top:18px}
+section{padding:110px 0;position:relative}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:var(--mint);color:#07120e;box-shadow:0 10px 30px rgba(119,242,200,.25)}
+.btn-main:hover{box-shadow:0 14px 40px rgba(119,242,200,.4)}
+.btn-ghost{border:1px solid var(--line2);color:var(--text)}
+.btn-ghost:hover{background:rgba(255,255,255,.05)}
+.btn svg{width:18px;height:18px}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.scrolled{background:rgba(10,13,22,.82);backdrop-filter:blur(14px);border-color:var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em}
+.logo-mark{width:30px;height:30px;border-radius:9px;background:#151c30;border:1px solid var(--line2);display:grid;place-items:center}
+.logo-mark i{display:block;width:14px;height:6px;border-radius:3px;background:var(--grad)}
+.nav-links{display:flex;gap:30px;font-size:14px;color:var(--soft)}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{padding:10px 18px;font-size:14px}
+@media (max-width:860px){.nav-links{display:none}}
+
+/* hero */
+.hero{padding:140px 0 80px;min-height:100vh;display:flex;align-items:center;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(600px 400px at 80% 30%,rgba(146,125,255,.18),transparent 70%),
+  radial-gradient(500px 380px at 10% 80%,rgba(119,242,200,.10),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(180deg,#000 40%,transparent);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;position:relative;z-index:1}
+.status{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border:1px solid var(--line2);border-radius:999px;font-size:13px;color:var(--soft);background:rgba(255,255,255,.03)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(119,242,200,.6);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(119,242,200,.55)}80%,100%{box-shadow:0 0 0 10px rgba(119,242,200,0)}}
+.hero h1{font-size:clamp(44px,7vw,88px);font-weight:800;margin-top:26px}
+.hero h1 em{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+.hero .lead{margin-top:24px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.stats{display:grid;grid-template-columns:repeat(3,auto);gap:38px;margin-top:56px;justify-content:start}
+.stat b{display:block;font-size:34px;font-weight:800;letter-spacing:-.03em}
+.stat span{font-size:13px;color:var(--mute)}
+
+.portrait{position:relative;justify-self:end;width:min(420px,100%)}
+.portrait .frame{border-radius:220px 220px 26px 26px;overflow:hidden;border:1px solid var(--line2);background:#30343c;aspect-ratio:720/926;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.portrait .frame img{width:100%;height:100%;object-fit:cover}
+.chip-float{position:absolute;display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:14px;background:rgba(18,24,41,.88);backdrop-filter:blur(10px);border:1px solid var(--line2);font-size:13px;box-shadow:0 20px 40px rgba(0,0,0,.35);animation:bob 6s ease-in-out infinite;white-space:nowrap}
+.chip-float small{display:block;color:var(--mute);font-size:11px}
+.chip-float .ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-size:15px}
+.cf1{left:-70px;top:22%}
+.cf2{right:-30px;top:52%;animation-delay:-2s}
+.cf3{left:-40px;bottom:8%;animation-delay:-4s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:70px}
+  .portrait{justify-self:center;width:min(340px,80%)}
+  .cf1{left:-40px}.cf2{right:-34px}.cf3{left:-30px}
+}
+@media (max-width:600px){
+  .stats{grid-template-columns:repeat(3,1fr);gap:16px}.stat b{font-size:26px}
+  .chip-float{font-size:12px;padding:8px 11px;gap:8px}.chip-float .ic{width:26px;height:26px;font-size:13px}
+  .cf1{top:auto;bottom:22%;left:-14px}.cf2{display:none}.cf3{left:auto;right:-14px;bottom:5%}
+}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;background:var(--bg2)}
+.marquee-track{display:flex;gap:44px;width:max-content;animation:scroll 40s linear infinite}
+.marquee span{font-family:var(--mono);font-size:14px;color:var(--soft);white-space:nowrap;display:flex;align-items:center;gap:44px}
+.marquee span::after{content:"✦";color:var(--violet);font-size:10px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* pains */
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.pain{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:border-color .3s,transform .3s}
+.pain:hover{border-color:rgba(119,242,200,.35);transform:translateY(-4px)}
+.pain .q{font-family:var(--serif);font-style:italic;font-size:23px;line-height:1.25;color:var(--text)}
+.pain .fix{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line2);font-size:14.5px;color:var(--soft);display:flex;gap:10px}
+.pain .fix b{color:var(--mint);font-family:var(--mono);font-size:11px;letter-spacing:.1em;padding-top:3px}
+@media (max-width:900px){.pains{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.pains{grid-template-columns:1fr}}
+
+/* systems */
+.sys-wrap{margin-top:56px;display:grid;grid-template-columns:280px 1fr;gap:24px}
+.tabs{display:flex;flex-direction:column;gap:8px}
+.tab{text-align:left;background:transparent;border:1px solid var(--line);color:var(--soft);border-radius:14px;padding:16px 18px;cursor:pointer;font:inherit;transition:all .25s}
+.tab b{display:block;color:var(--text);font-size:16px}
+.tab small{font-size:13px}
+.tab:hover{background:rgba(255,255,255,.03)}
+.tab[aria-selected="true"]{background:var(--card2);border-color:rgba(146,125,255,.55);box-shadow:inset 3px 0 0 var(--violet)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px;display:none;position:relative;overflow:hidden}
+.panel.active{display:block;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.panel::before{content:"";position:absolute;right:-120px;top:-120px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(146,125,255,.18),transparent 70%)}
+.panel-head{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-start;position:relative}
+.panel h3{font-size:28px}
+.panel .who{color:var(--soft);margin-top:6px;max-width:560px}
+.badge{font-family:var(--mono);font-size:12px;padding:6px 12px;border-radius:999px;border:1px solid rgba(119,242,200,.35);color:var(--mint);white-space:nowrap}
+.flows{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px;position:relative}
+.flow{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.flow b{display:flex;gap:10px;align-items:baseline;font-size:15px}
+.flow b i{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--violet)}
+.flow p{font-size:14px;color:var(--soft);margin-top:4px}
+.apps{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;position:relative}
+.apps span{font-size:12.5px;padding:6px 11px;border-radius:8px;background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--soft)}
+@media (max-width:900px){.sys-wrap{grid-template-columns:1fr}.tabs{flex-direction:row;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.tab{min-width:200px}.flows{grid-template-columns:1fr}.panel{padding:24px}}
+
+/* more */
+.more{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.mcard .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:19px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.mcard h4{font-size:17px;margin-top:16px}
+.mcard ul{list-style:none;margin-top:12px;display:grid;gap:9px}
+.mcard li{font-size:14px;color:var(--soft);padding-left:16px;position:relative}
+.mcard li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:2px;background:var(--violet)}
+@media (max-width:1000px){.more{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.more{grid-template-columns:1fr}}
+.more-title{margin-top:70px;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.more-title h3{font-size:26px}
+.more-title p{color:var(--mute);font-size:14px}
+
+/* demos */
+.demos{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:56px}
+.demo{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.demo.big{grid-column:span 3}
+.vid{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer;border:0;padding:0;width:100%;display:block}
+.vid img{width:100%;height:100%;object-fit:cover;opacity:.82;transition:opacity .3s,transform .5s}
+.vid:hover img{opacity:1;transform:scale(1.03)}
+.vid .play{position:absolute;inset:0;margin:auto;width:66px;height:66px;border-radius:50%;background:rgba(119,242,200,.95);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .25s}
+.vid:hover .play{transform:scale(1.08)}
+.vid .play svg{width:24px;height:24px;margin-left:4px;fill:#07120e}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.demo-body{padding:20px 22px 22px}
+.demo-body h4{font-size:18px}
+.demo-body p{font-size:14.5px;color:var(--soft);margin-top:6px}
+.demo-body a{display:inline-block;margin-top:12px;font-size:13px;color:var(--mute)}
+.demo-body a:hover{color:var(--mint)}
+.watch{display:inline-flex;align-items:center;gap:8px;margin-top:22px;position:relative;font-size:14px;font-weight:600;color:var(--mint)}
+.watch:hover{text-decoration:underline}
+@media (max-width:900px){.demos{grid-template-columns:1fr 1fr}.demo,.demo.big{grid-column:span 1}.demo:last-child{grid-column:span 2}}
+@media (max-width:600px){.demos{grid-template-columns:1fr}.demo:last-child{grid-column:span 1}}
+
+/* why */
+.why{background:var(--bg2);border-block:1px solid var(--line)}
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:56px}
+.wcard{padding:30px;border-radius:var(--r);border:1px solid var(--line);background:var(--card);display:grid;grid-template-columns:auto 1fr;gap:20px}
+.wcard .n{font-family:var(--serif);font-style:italic;font-size:44px;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:4px}
+.wcard h3{font-size:20px}
+.wcard p{color:var(--soft);margin-top:8px;font-size:15px}
+@media (max-width:760px){.why-grid{grid-template-columns:1fr}}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:60px;position:relative}
+.steps::before{content:"";position:absolute;left:24px;right:24px;top:23px;height:2px;background:linear-gradient(90deg,var(--mint),var(--violet));opacity:.35}
+.step{padding-right:20px;position:relative}
+.step .num{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:2px solid var(--violet);font-family:var(--mono);font-weight:600;font-size:14px;position:relative}
+.step:first-child .num{border-color:var(--mint)}
+.step h4{font-size:18px;margin-top:20px}
+.step p{font-size:14.5px;color:var(--soft);margin-top:8px}
+@media (max-width:900px){.steps{grid-template-columns:1fr;gap:28px}.steps::before{left:23px;right:auto;top:10px;bottom:10px;width:2px;height:auto;background:linear-gradient(180deg,var(--mint),var(--violet))}.step{display:grid;grid-template-columns:48px 1fr;gap:0 20px;padding:0}.step h4{margin-top:10px}.step p{grid-column:2}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.about-img{position:relative;border-radius:28px;background:linear-gradient(160deg,#1c2440,#101524);border:1px solid var(--line);overflow:hidden;aspect-ratio:4/4.4;display:flex;align-items:flex-end;justify-content:center}
+.about-img::before{content:"";position:absolute;width:80%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(119,242,200,.22),transparent 65%);top:10%}
+.about-img img{position:relative;height:93%;width:auto;max-width:94%;object-fit:contain;object-position:bottom}
+.about p{color:var(--soft);margin-top:18px;font-size:16.5px}
+.about p b{color:var(--text);font-weight:600}
+.creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.creds span{font-size:13px;padding:8px 14px;border-radius:999px;border:1px solid var(--line2);color:var(--soft)}
+@media (max-width:900px){.about-grid{grid-template-columns:1fr;gap:44px}.about-img{max-width:440px}}
+
+/* faq */
+.faq{margin-top:50px;display:grid;gap:12px;max-width:820px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 24px}
+summary{list-style:none;cursor:pointer;padding:22px 0;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--mono);color:var(--mint);font-size:20px;line-height:1;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--soft);padding-bottom:22px;margin-top:-6px}
+
+/* cta */
+.cta{padding:120px 0}
+.cta-box{border-radius:32px;padding:clamp(40px,7vw,80px);background:radial-gradient(500px 300px at 85% 0%,rgba(146,125,255,.35),transparent 70%),radial-gradient(500px 300px at 0% 100%,rgba(119,242,200,.2),transparent 70%),var(--card);border:1px solid var(--line2);text-align:center}
+.cta-box h2{font-size:clamp(34px,5.5vw,64px);max-width:820px;margin-inline:auto}
+.cta-box .lead{margin-inline:auto}
+.cta-box .hero-ctas{justify-content:center}
+.contact-line{margin-top:28px;font-size:14px;color:var(--mute);display:flex;gap:10px 24px;justify-content:center;flex-wrap:wrap}
+.contact-line a{color:var(--soft)}
+.contact-line a:hover{color:var(--text)}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:6px}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="logo"><span class="logo-mark"><i></i></span>Joe Comfort Ime</a>
+    <div class="nav-links">
+      <a href="#problems">Problems I fix</a>
+      <a href="#systems">Systems</a>
+      <a href="#demos">Demos</a>
+      <a href="#process">How it works</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="btn btn-main nav-cta" href="https://wa.me/2348139940349?text=Hi%20Joe%2C%20I%27d%20like%20to%20automate%20part%20of%20my%20business." target="_blank" rel="noopener">Let's talk</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="status"><span class="dot"></span>Taking on new automation projects</span>
+      <h1>Your business,<br>running on <em>autopilot.</em></h1>
+      <p class="lead">I'm Joe, an AI automation specialist. I build systems that answer your customers on WhatsApp, book appointments, chase payments, follow up leads and send you a report every morning, so you and your team stop doing the same work by hand.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-main" href="https://wa.me/2348139940349?text=Hi%20Joe%2C%20I%27d%20like%20to%20automate%20part%20of%20my%20business." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .3-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+          Chat on WhatsApp</a>
+        <a class="btn btn-ghost" href="#systems">See the systems I've built →</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>100+</b><span>automations built</span></div>
+        <div class="stat"><b>30+</b><span>apps connected</span></div>
+        <div class="stat"><b>24/7</b><span>they keep working</span></div>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="frame"><img src="img/joe-hero.jpg" alt="Joe Comfort Ime, AI automation specialist" width="720" height="926"></div>
+      <div class="chip-float cf1"><span class="ic" style="background:rgba(119,242,200,.15)">💬</span><div>New booking confirmed<small>WhatsApp · 2:14 AM</small></div></div>
+      <div class="chip-float cf2"><span class="ic" style="background:rgba(255,184,92,.15)">₦</span><div>Payment reminder sent<small>3 invoices chased</small></div></div>
+      <div class="chip-float cf3"><span class="ic" style="background:rgba(146,125,255,.18)">📊</span><div>Owner report ready<small>Every morning, 8 AM</small></div></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-label="Tools I work with">
+  <div class="marquee-track">
+    <span>Make.com</span><span>n8n</span><span>Zapier</span><span>OpenAI</span><span>Claude</span><span>WhatsApp Business</span><span>Google Sheets</span><span>HubSpot</span><span>Airtable</span><span>Slack</span><span>Notion</span><span>ClickUp</span><span>Google Calendar</span><span>Calendly</span><span>Fireflies</span><span>Apify</span><span>Telegram</span><span>Gmail</span><span>PDF.co</span>
+    <span>Make.com</span><span>n8n</span><span>Zapier</span><span>OpenAI</span><span>Claude</span><span>WhatsApp Business</span><span>Google Sheets</span><span>HubSpot</span><span>Airtable</span><span>Slack</span><span>Notion</span><span>ClickUp</span><span>Google Calendar</span><span>Calendly</span><span>Fireflies</span><span>Apify</span><span>Telegram</span><span>Gmail</span><span>PDF.co</span>
+  </div>
+</div>
+
+<section id="problems">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Sound familiar?</span>
+      <h2>The work that eats your day <em>can run itself.</em></h2>
+      <p class="lead">Most businesses lose money in the gaps: the message nobody answered, the invoice nobody chased, the lead nobody called back. These are the gaps I close.</p>
+    </div>
+    <div class="pains">
+      <div class="pain reveal"><p class="q">"Customers message at night and nobody replies until morning."</p><p class="fix"><b>FIX</b>An AI receptionist on WhatsApp answers questions, quotes prices and books them in, any time of day.</p></div>
+      <div class="pain reveal"><p class="q">"People book, then don't show up."</p><p class="fix"><b>FIX</b>Automatic reminders before every appointment, a follow-up after no-shows, and easy rescheduling by chat.</p></div>
+      <div class="pain reveal"><p class="q">"I spend days chasing payments."</p><p class="fix"><b>FIX</b>Polite reminders go out on schedule, receipts are sent when payment lands, and you're alerted to anything unpaid.</p></div>
+      <div class="pain reveal"><p class="q">"Leads come in, then go cold."</p><p class="fix"><b>FIX</b>Every lead is captured, scored and followed up, and your sales team gets a daily call list.</p></div>
+      <div class="pain reveal"><p class="q">"I never know what happened today without asking."</p><p class="fix"><b>FIX</b>A daily and weekly summary lands on your WhatsApp or Slack: bookings, sales, payments, problems.</p></div>
+      <div class="pain reveal"><p class="q">"My team copies data between apps all day."</p><p class="fix"><b>FIX</b>Your tools talk to each other. Forms, CRM, sheets, email and chat update themselves.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="systems" style="padding-top:40px">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Systems I've built</span>
+      <h2>Complete systems, <em>not one-off zaps.</em></h2>
+      <p class="lead">Each one is a set of connected automations that runs a whole part of a business. Pick an industry to see what's inside.</p>
+    </div>
+
+    <div class="sys-wrap reveal">
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" aria-selected="true" data-p="p1"><b>Salons &amp; beauty</b><small>BeautyFlow · 10 automations</small></button>
+        <button class="tab" role="tab" aria-selected="false" data-p="p2"><b>Real estate</b><small>Property office · 8 automations</small></button>
+        <button class="tab" role="tab" aria-selected="false" data-p="p3"><b>Laundry &amp; services</b><small>Laundromat · 5 automations</small></button>
+        <button class="tab" role="tab" aria-selected="false" data-p="p4"><b>Sales teams</b><small>HubSpot sales engine · 9 automations</small></button>
+        <button class="tab" role="tab" aria-selected="false" data-p="p5"><b>Finance &amp; admin</b><small>Back office · 7 automations</small></button>
+      </div>
+
+      <div>
+        <div class="panel active" id="p1" role="tabpanel">
+          <div class="panel-head"><div><h3>BeautyFlow</h3><p class="who">A salon that runs its front desk on WhatsApp: customers chat, book, reschedule and get reminded, and the owner gets the numbers every day.</p></div><span class="badge">WhatsApp-first</span></div>
+          <div class="flows">
+            <div class="flow"><b><i>01</i>AI WhatsApp receptionist</b><p>Answers questions about services and prices, in a natural voice, day or night.</p></div>
+            <div class="flow"><b><i>02</i>Booking engine</b><p>Checks free slots on Google Calendar and confirms the booking in the chat.</p></div>
+            <div class="flow"><b><i>03</i>Cancel &amp; reschedule</b><p>Customers move their own appointments; the calendar updates itself.</p></div>
+            <div class="flow"><b><i>04</i>Appointment reminders</b><p>Automatic reminders before each visit to cut no-shows.</p></div>
+            <div class="flow"><b><i>05</i>Follow-up &amp; no-shows</b><p>Thank-you messages after visits, and a gentle nudge to anyone who missed.</p></div>
+            <div class="flow"><b><i>06</i>Win-back &amp; owner reports</b><p>AI-written messages to bring back quiet clients, tracked to see who returned. Daily and weekly summaries to the owner.</p></div>
+          </div>
+          <div class="apps"><span>WhatsApp Business</span><span>OpenAI</span><span>Google Calendar</span><span>Google Sheets</span><span>Make.com</span></div>
+          <a class="watch" href="#demos" data-play="gUWsYTljpFs">▶ Watch the salon demo</a>
+        </div>
+
+        <div class="panel" id="p2" role="tabpanel">
+          <div class="panel-head"><div><h3>Real estate office</h3><p class="who">For agencies and landlords: every enquiry answered, every lead followed up, every inspection booked and every rent payment tracked.</p></div><span class="badge">Leads → keys → rent</span></div>
+          <div class="flows">
+            <div class="flow"><b><i>01</i>AI inbound assistant</b><p>Replies to property enquiries on WhatsApp and asks the right qualifying questions.</p></div>
+            <div class="flow"><b><i>02</i>Lead capture</b><p>Every enquiry lands in one lead sheet, nothing lost in chats.</p></div>
+            <div class="flow"><b><i>03</i>Follow-up engine</b><p>AI-written follow-ups so warm leads don't go cold.</p></div>
+            <div class="flow"><b><i>04</i>Agent daily call list</b><p>Each agent gets the list of people to call today, on WhatsApp.</p></div>
+            <div class="flow"><b><i>05</i>Inspection manager</b><p>Books viewings, confirms them and keeps agents and clients in sync.</p></div>
+            <div class="flow"><b><i>06</i>Rent collection &amp; Monday report</b><p>Daily payment reminders, automatic receipts, and an AI-written weekly report for the owner.</p></div>
+          </div>
+          <div class="apps"><span>WhatsApp Business</span><span>OpenAI</span><span>Google Sheets</span><span>Make.com</span></div>
+          <a class="watch" href="#demos" data-play="x_wQu8pSsUc">▶ Watch the real estate demo</a>
+        </div>
+
+        <div class="panel" id="p3" role="tabpanel">
+          <div class="panel-head"><div><h3>Laundromat</h3><p class="who">For service businesses that handle many small orders: customers always know where their order is, and no money slips through the cracks.</p></div><span class="badge">Stops revenue leaks</span></div>
+          <div class="flows">
+            <div class="flow"><b><i>01</i>New order intake</b><p>Orders are logged with service, quantity, price and branch.</p></div>
+            <div class="flow"><b><i>02</i>Status updates</b><p>Customers get a WhatsApp message each time their order moves forward.</p></div>
+            <div class="flow"><b><i>03</i>Ready-order recovery</b><p>Reminders for orders that are ready but not yet collected.</p></div>
+            <div class="flow"><b><i>04</i>Win-back engine</b><p>Re-engages customers who haven't returned in a while.</p></div>
+            <div class="flow"><b><i>05</i>Leakage alert</b><p>Finds orders that were collected with no payment recorded and sends the owner one clear summary.</p></div>
+          </div>
+          <div class="apps"><span>WhatsApp</span><span>Google Sheets</span><span>Make.com</span></div>
+        </div>
+
+        <div class="panel" id="p4" role="tabpanel">
+          <div class="panel-head"><div><h3>HubSpot sales engine</h3><p class="who">For B2B teams: the CRM updates itself after every call, reps walk into meetings prepared, and won deals hand over cleanly.</p></div><span class="badge">CRM on autopilot</span></div>
+          <div class="flows">
+            <div class="flow"><b><i>01</i>Call intelligence</b><p>Sales calls are transcribed, summarised by AI and written back to HubSpot.</p></div>
+            <div class="flow"><b><i>02</i>Pre-call briefing</b><p>Before each meeting, a research brief on the prospect is ready in Slack.</p></div>
+            <div class="flow"><b><i>03</i>Lead routing</b><p>New inbound leads go to the right rep by location, instantly.</p></div>
+            <div class="flow"><b><i>04</i>Personalised outreach</b><p>AI drafts outreach based on each prospect's company and tech stack.</p></div>
+            <div class="flow"><b><i>05</i>Lost-deal objections</b><p>Collects the reasons deals were lost so the team can fix the pitch.</p></div>
+            <div class="flow"><b><i>06</i>Closed-won handoff</b><p>Won deals create onboarding tasks in ClickUp and alert the team, plus AI case-study drafts from sales calls.</p></div>
+          </div>
+          <div class="apps"><span>HubSpot</span><span>Fireflies.ai</span><span>OpenAI</span><span>Perplexity</span><span>Slack</span><span>ClickUp</span><span>Notion</span><span>Google Calendar</span></div>
+        </div>
+
+        <div class="panel" id="p5" role="tabpanel">
+          <div class="panel-head"><div><h3>Finance &amp; back office</h3><p class="who">For owners buried in receipts and statements: documents are read by AI, sorted, and turned into numbers you can act on.</p></div><span class="badge">AI document reading</span></div>
+          <div class="flows">
+            <div class="flow"><b><i>01</i>Bank statement system</b><p>Upload a PDF statement; AI extracts and categorises every transaction.</p></div>
+            <div class="flow"><b><i>02</i>Finance dashboard</b><p>Income and spending pulled together automatically, with AI summaries by email.</p></div>
+            <div class="flow"><b><i>03</i>Expense tracker</b><p>Snap a receipt on Telegram; it's read and logged in seconds.</p></div>
+            <div class="flow"><b><i>04</i>Invoices &amp; receipts</b><p>Invoices generated as PDFs, receipts filed in Drive and logged.</p></div>
+            <div class="flow"><b><i>05</i>Payment reminders</b><p>Scheduled, polite reminders for anything overdue.</p></div>
+            <div class="flow"><b><i>06</i>Payment approval</b><p>Requests go to a manager in Slack to approve before money moves.</p></div>
+          </div>
+          <div class="apps"><span>Airtable</span><span>PDF.co</span><span>OpenAI</span><span>Telegram</span><span>Google Drive</span><span>Gmail</span><span>Slack</span></div>
+          <a class="watch" href="#demos" data-play="tzC0fMbDYuI">▶ Watch the finance demo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="more-title reveal"><h3>And many more</h3><p>A sample of the other systems I've built</p></div>
+    <div class="more">
+      <div class="mcard reveal"><div class="ic">🎯</div><h4>Lead generation</h4><ul><li>Google Maps lead scraper</li><li>AI lead enrichment</li><li>Personalised icebreakers</li><li>AI cold outreach + reply tracking</li></ul></div>
+      <div class="mcard reveal"><div class="ic">🤖</div><h4>AI agents</h4><ul><li>Customer service agent on WhatsApp</li><li>Customer feedback agent with human approval</li><li>Sales outreach agent</li><li>Inventory &amp; order manager</li></ul></div>
+      <div class="mcard reveal"><div class="ic">🗂️</div><h4>Operations</h4><ul><li>AI recruiter that reads and scores CVs</li><li>AI legal document assistant</li><li>Meeting assistant &amp; voice-to-task</li><li>Proposal builder in Google Slides</li></ul></div>
+      <div class="mcard reveal"><div class="ic">📣</div><h4>Marketing &amp; customers</h4><ul><li>Social media posting from a content calendar</li><li>Order capture from WhatsApp and email</li><li>Referral &amp; upsell engines</li><li>Competitor &amp; market reports</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="demos" style="padding-top:20px">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Watch them work</span>
+      <h2>Don't take my word for it. <em>See the demos.</em></h2>
+      <p class="lead">Walkthroughs of real systems I've built, from the first message to the final report.</p>
+    </div>
+    <div class="demos">
+      <article class="demo big reveal">
+        <button class="vid" data-id="gUWsYTljpFs" aria-label="Play the salon systems demo"><img src="https://i.ytimg.com/vi/gUWsYTljpFs/hqdefault.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <div class="demo-body"><h4>Salon systems</h4><p>WhatsApp receptionist, bookings, reminders, win-back messages and owner reports for a beauty business.</p><a href="https://youtu.be/gUWsYTljpFs" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
+      </article>
+      <article class="demo big reveal">
+        <button class="vid" data-id="x_wQu8pSsUc" aria-label="Play the real estate systems demo"><img src="https://i.ytimg.com/vi/x_wQu8pSsUc/hqdefault.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <div class="demo-body"><h4>Real estate systems</h4><p>Enquiries answered, leads followed up, inspections booked and rent collected, all on WhatsApp.</p><a href="https://youtu.be/x_wQu8pSsUc" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
+      </article>
+      <article class="demo reveal">
+        <button class="vid" data-id="tzC0fMbDYuI" aria-label="Play the financial tracking system demo"><img src="https://i.ytimg.com/vi/tzC0fMbDYuI/hqdefault.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <div class="demo-body"><h4>Financial tracking system</h4><p>Statements and receipts read by AI, sorted, and turned into clear numbers.</p><a href="https://youtu.be/tzC0fMbDYuI" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
+      </article>
+      <article class="demo reveal">
+        <button class="vid" data-id="JbkD-ydJi70" aria-label="Play the recruitment agency systems demo"><img src="https://i.ytimg.com/vi/JbkD-ydJi70/hqdefault.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <div class="demo-body"><h4>Recruitment agency systems</h4><p>AI automations for recruitment agencies, including CVs read and scored against the role so recruiters see the best candidates first.</p><a href="https://youtu.be/JbkD-ydJi70" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
+      </article>
+      <article class="demo reveal">
+        <button class="vid" data-id="2McV5-jiXkw" aria-label="Play the call assistant demo"><img src="https://i.ytimg.com/vi/2McV5-jiXkw/hqdefault.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <div class="demo-body"><h4>AI call assistant</h4><p>An AI voice agent that answers your business calls, so you never miss a customer again.</p><a href="https://youtu.be/2McV5-jiXkw" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Why work with me</span>
+      <h2>I build for the business, <em>not for the tech.</em></h2>
+    </div>
+    <div class="why-grid">
+      <div class="wcard reveal"><span class="n">01</span><div><h3>I understand how businesses make money</h3><p>Before automation, I spent years running marketing, social media and ad campaigns for companies. I look for where you're losing customers and cash first, then automate that.</p></div></div>
+      <div class="wcard reveal"><span class="n">02</span><div><h3>Built to keep running</h3><p>Every system logs what it does, alerts someone when something fails, and has a manual fallback. You won't find out it broke from an angry customer.</p></div></div>
+      <div class="wcard reveal"><span class="n">03</span><div><h3>A human stays in control</h3><p>AI drafts, sorts and replies, but anything important (payments, approvals, sensitive messages) goes to a person to check first.</p></div></div>
+      <div class="wcard reveal"><span class="n">04</span><div><h3>Works with the tools you already use</h3><p>WhatsApp, Google Sheets, HubSpot, Airtable, Slack: I connect what you have. No expensive new software your team has to learn.</p></div></div>
+      <div class="wcard reveal"><span class="n">05</span><div><h3>Many platforms, the right one for you</h3><p>Make, n8n, Zapier or custom code. I pick what's cheapest and most reliable for your volume, not what's trendy.</p></div></div>
+      <div class="wcard reveal"><span class="n">06</span><div><h3>You own it and understand it</h3><p>Plain-language documentation and a walkthrough for your team. You'll know what each automation does and how to switch it off.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">How it works</span>
+      <h2>From first chat to <em>running system.</em></h2>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><span class="num">01</span><h4>Free discovery call</h4><p>You tell me where time and money are slipping away. I ask a lot of questions.</p></div>
+      <div class="step"><span class="num">02</span><h4>Map &amp; plan</h4><p>I map your process and show you what to automate first, and what it will save.</p></div>
+      <div class="step"><span class="num">03</span><h4>Build</h4><p>I build the system on your accounts, connected to the tools you already use.</p></div>
+      <div class="step"><span class="num">04</span><h4>Test with real cases</h4><p>We run it on real examples and edge cases before any customer sees it.</p></div>
+      <div class="step"><span class="num">05</span><h4>Launch &amp; support</h4><p>Handover, training, documentation, and support while it beds in.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about" style="padding-top:40px">
+  <div class="wrap about-grid">
+    <div class="about-img reveal"><img src="img/joe-cutout.webp" alt="Joe Comfort Ime" loading="lazy" width="831" height="900"></div>
+    <div class="reveal">
+      <span class="eyebrow">About me</span>
+      <h2>Hi, I'm <em>Joe.</em></h2>
+      <p>I'm an AI automation specialist based in Port Harcourt, Nigeria, working with businesses anywhere in the world. I hold a <b>First Class B.Sc. in Computer Science</b>, and I've spent the last few years on both sides of growth: running marketing and social media for companies, and building the systems that do the repetitive work behind them.</p>
+      <p>I've built <b>more than 100 automations</b> on Make, n8n and Zapier, plus custom tools in code. Small business or growing team, my job is the same: find the work that keeps your people busy but doesn't need them, and hand it to a system that never forgets.</p>
+      <div class="creds"><span>B.Sc. Computer Science · First Class</span><span>Make · n8n · Zapier</span><span>Claude Code</span><span>Google Ads &amp; Meta certified</span><span>HubSpot certified</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:40px">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Questions</span>
+      <h2>Good to <em>know.</em></h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary>Do I need to be technical?</summary><p>No. You explain how your business works; I handle the building. You'll get a simple guide and a walkthrough so you know what's running.</p></details>
+      <details><summary>Will I have to change the tools I use?</summary><p>Usually not. I connect the tools you already have, like WhatsApp, Google Sheets, your CRM or email. If something new would genuinely save you money, I'll explain why first.</p></details>
+      <details><summary>What happens if something breaks?</summary><p>Every system I build logs its activity and alerts someone when a step fails, with a manual fallback so the business keeps moving. I also offer ongoing maintenance.</p></details>
+      <details><summary>How long does a project take?</summary><p>A single automation can be live within days. A complete system, like a WhatsApp booking desk, typically takes one to three weeks including testing.</p></details>
+      <details><summary>Do you work with businesses outside Nigeria?</summary><p>Yes. I work remotely with clients anywhere and adjust to your time zone for calls.</p></details>
+      <details><summary>Can AI talk to my customers without embarrassing me?</summary><p>AI replies are tested on real examples first and kept to what your business actually offers. Anything sensitive or unclear is passed to a person instead of guessed.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <div class="cta-box reveal">
+      <span class="eyebrow">Let's build yours</span>
+      <h2>What would you do with <em>10 extra hours</em> a week?</h2>
+      <p class="lead">Tell me about the task you're tired of doing. I'll tell you honestly whether it can be automated, and how.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-main" href="https://wa.me/2348139940349?text=Hi%20Joe%2C%20I%27d%20like%20to%20automate%20part%20of%20my%20business." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .3-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+          Chat on WhatsApp</a>
+        <a class="btn btn-ghost" href="mailto:joecomfort70@gmail.com?subject=Automation%20project">Send an email</a>
+      </div>
+      <div class="contact-line"><a href="mailto:joecomfort70@gmail.com">joecomfort70@gmail.com</a><a href="tel:+2348139940349">+234 813 994 0349</a><span>Port Harcourt, Nigeria · Remote worldwide</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© <span id="yr">2026</span> Joe Comfort Ime · AI Automation Specialist</span><a href="#top">Back to top ↑</a></div>
+</footer>
+
+<script>
+  const nav=document.getElementById('nav');
+  const onScroll=()=>nav.classList.toggle('scrolled',scrollY>20);
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3)*80+'ms';io.observe(el)});
+
+  const playVid=btn=>{
+    if(btn.querySelector('iframe'))return;
+    const f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+btn.dataset.id+'?autoplay=1&rel=0';
+    f.title=btn.getAttribute('aria-label');
+    f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.allowFullscreen=true;
+    btn.innerHTML='';btn.appendChild(f);btn.style.cursor='default';
+  };
+  document.querySelectorAll('.vid').forEach(b=>b.addEventListener('click',()=>playVid(b)));
+  document.querySelectorAll('.watch').forEach(a=>a.addEventListener('click',e=>{
+    e.preventDefault();
+    const b=document.querySelector('.vid[data-id="'+a.dataset.play+'"]');
+    b.closest('.demo').scrollIntoView({behavior:'smooth',block:'center'});
+    setTimeout(()=>playVid(b),500);
+  }));
+
+  const tabs=[...document.querySelectorAll('.tab')];
+  tabs.forEach(t=>t.addEventListener('click',()=>{
+    tabs.forEach(x=>x.setAttribute('aria-selected',x===t));
+    document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id===t.dataset.p));
+  }));
+</script>
+</body>
+</html>
